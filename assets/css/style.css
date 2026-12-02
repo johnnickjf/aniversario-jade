@@ -66,3 +66,8 @@ button,a{-webkit-tap-highlight-color:transparent}
 .exporting .rise,.exporting .cvr,.exporting .bks{opacity:1!important;transform:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.pn,.hc,.gr,.rise,.cvr,.bks,.rv{transition-duration:.01s!important;transition-delay:0s!important}.dot{animation:none!important}}
 .exporting .inv{min-height:0!important}
+.exporting.pdf .info.dh{display:block!important}
+.exporting.pdf .dh .fl{display:none!important}
+.back{display:none;position:absolute;top:18px;left:14px;z-index:5;width:40px;height:40px;border-radius:50%;border:0;background:rgba(247,239,230,.85);color:#6E0F35;font-size:20px;line-height:1;cursor:pointer;align-items:center;justify-content:center;box-shadow:0 1px 6px rgba(74,10,30,.18);transition:background .2s}
+.back:hover{background:#F7EFE6}
+.done .back{display:flex}

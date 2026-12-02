@@ -27,9 +27,9 @@ if(lv>=2)h+='<div class="bk rv"><div style="font-size:20px;font-style:italic;lin
 if(lv>=3&&g.fotos){var im='';for(var i=1;i<=g.fotos;i++)im+='<img src="assets/img/fotos/'+g.id+'/'+i+'.jpg" alt="Foto '+i+' de '+esc(f)+' e Jade" loading="lazy">';
 h+='<div class="bk rv"><div class="gal">'+im+'</div></div>'}
 if(lv>=3)h+='<div class="bk rv"><div style="background:#4A0A1E;color:#F7EFE6;padding:20px 18px;margin:4px 0 20px;text-align:left"><div class="lbl" style="font-size:10px;color:#FFB6C1;margin-bottom:8px">Mensagem especial</div><div style="font-size:19px;line-height:1.5;font-style:italic">'+esc(g.especial||P.especial)+'</div></div></div>';
-h+='<div class="bk rv info"><div style="margin:4px 0 22px;border-top:.5px solid #C45F78;padding-top:20px"><div class="lbl" style="font-size:10px;margin-bottom:14px">Faltam</div><div class="cd light" data-cd style="margin-bottom:24px"></div><div style="display:flex;justify-content:center;gap:34px"><div><div class="lbl" style="font-size:10px">Data</div><div style="font-size:24px">'+E.dataTexto+'</div></div><div><div class="lbl" style="font-size:10px">Hora</div><div style="font-size:24px">'+E.horaTexto+'</div></div></div></div></div>';
+h+='<div class="bk rv info dh"><div style="margin:4px 0 22px;border-top:.5px solid #C45F78;padding-top:20px"><div class="lbl fl" style="font-size:10px;margin-bottom:14px">Faltam</div><div class="cd light fl" data-cd style="margin-bottom:24px"></div><div style="display:flex;justify-content:center;gap:34px"><div><div class="lbl" style="font-size:10px">Data</div><div style="font-size:24px">'+E.dataTexto+'</div></div><div><div class="lbl" style="font-size:10px">Hora</div><div style="font-size:24px">'+E.horaTexto+'</div></div></div></div></div>';
 h+='<div class="bk rv info"><div style="padding:0 0 20px"><div class="lbl" style="font-size:10px;margin-bottom:6px">Onde</div><div style="font-size:26px;line-height:1.2;margin-bottom:14px">'+esc(E.local)+'</div><a class="btn noexp" href="'+E.mapa+'" target="_blank" rel="noopener" style="padding:11px 0"><i class="ti ti-map-pin" style="font-size:15px;vertical-align:-2px;margin-right:4px"></i>Ver no mapa</a></div></div>';
-h+='<div class="bk rv info"><div style="background:#F1D3D3;padding:14px 16px;margin-bottom:22px;text-align:left"><div class="lbl" style="font-size:10px;margin-bottom:4px">Observações</div><div style="font-size:18px;line-height:1.4">'+esc(E.observacoes)+'</div></div></div>';
+h+='<div class="bk rv info"><div style="background:#F1D3D3;padding:14px 16px;margin-bottom:22px;text-align:left"><div class="lbl" style="font-size:10px;margin-bottom:4px">Observações</div><div style="font-size:18px;line-height:1.4;white-space:pre-line">'+esc(E.observacoes)+'</div></div></div>';
 h+='<div class="bk rv info"><div><a class="btn noexp" href="https://wa.me/'+E.whatsapp+'?text='+encodeURIComponent(E.msgWhatsapp)+'" target="_blank" rel="noopener" style="background:#6E0F35;color:#F7EFE6;margin-bottom:6px"><i class="ti ti-brand-whatsapp" style="font-size:16px;vertical-align:-3px;margin-right:6px"></i>Confirmar presença</a><div class="sn noexp" style="font-size:11px;color:#6E0F35;margin-bottom:4px">Abre o WhatsApp com: '+esc(E.msgWhatsapp)+'</div><div class="sn" style="font-size:12px;font-weight:500;letter-spacing:.06em;color:#6E0F35;margin-bottom:14px">'+esc(E.prazo)+'</div><div class="noexp" style="display:flex;gap:8px"><button class="btn" data-ex="png" style="padding:11px 0"><i class="ti ti-download" style="font-size:15px;vertical-align:-2px;margin-right:4px"></i>PNG</button><button class="btn" data-ex="pdf" style="padding:11px 0"><i class="ti ti-download" style="font-size:15px;vertical-align:-2px;margin-right:4px"></i>PDF</button></div></div></div>';
 $('bks').innerHTML=h;
 $('pn').textContent=g.nome;
@@ -65,16 +65,25 @@ toast('Preparando seu convite…');
 var libs=[loadScript('assets/js/vendor/html2canvas.min.js')];
 if(tipo==='pdf')libs.push(loadScript('assets/js/vendor/jspdf.umd.min.js'));
 Promise.all(libs).then(function(){
-st.classList.add('exporting');
+st.classList.add('exporting');if(tipo==='pdf')st.classList.add('pdf');
 return new Promise(function(r){setTimeout(r,150)}).then(function(){return html2canvas($('inv'),{scale:2,useCORS:true,backgroundColor:'#F7EFE6'})});
 }).then(function(cv){
-st.classList.remove('exporting');
+st.classList.remove('exporting','pdf');
 var nome='convite-jade-'+cur.id;
 if(tipo==='png'){var a=document.createElement('a');a.download=nome+'.png';a.href=cv.toDataURL('image/png');a.click()}
 else{var w=cv.width/2,h=cv.height/2,pdf=new window.jspdf.jsPDF({unit:'px',format:[w,h],orientation:h>w?'p':'l',hotfixes:['px_scaling']});pdf.addImage(cv.toDataURL('image/jpeg',.92),'JPEG',0,0,w,h);pdf.save(nome+'.pdf')}
 toast('Convite baixado.');
-}).catch(function(e){st.classList.remove('exporting');console.error(e);toast(location.protocol==='file:'?'Para baixar, abra o site por um servidor (não direto pelo arquivo).':'Não foi possível baixar agora. Tente de novo.')});
+}).catch(function(e){st.classList.remove('exporting','pdf');console.error(e);toast(location.protocol==='file:'?'Para baixar, abra o site por um servidor (não direto pelo arquivo).':'Não foi possível baixar agora. Tente de novo.')});
 }
+function voltar(){
+timers.forEach(clearTimeout);timers=[];
+busy=false;cur=null;step=1;
+st.classList.remove('ok','open','done','exporting','pdf');
+inp.value='';msg.textContent='';$('dots').innerHTML='';
+try{history.replaceState(null,'',location.pathname)}catch(e){}
+window.scrollTo(0,0);inp.focus({preventScroll:true});
+}
+$('back').onclick=voltar;
 $('go').onclick=submit;
 inp.onkeydown=function(e){if(e.key==='Enter')submit()};
 inp.oninput=function(){msg.textContent='';inp.classList.remove('pulse');void inp.offsetWidth;inp.classList.add('pulse')};

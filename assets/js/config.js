@@ -1,13 +1,13 @@
 /* Dados do evento: edite aqui. */
 window.EVENTO = {
   aniversariante: "Jade",
-  data: "2026-12-10T19:30:00-03:00",
-  dataTexto: "10 · 12",
+  data: "2026-12-22T19:30:00-03:00",
+  dataTexto: "22 · 12",
   horaTexto: "19h30",
   local: "Point Nobre",
   mapa: "https://maps.app.goo.gl/gH8F8wX1VoEPaCZF9?g_st=ac",
-  observacoes: "Qualquer dúvida, é só me chamar.",
-  prazo: "Confirmar até dia 05/12",
+  observacoes: "Rodízio R$ 119,99 por pessoa, bebida inclusa.\nQualquer dúvida, é só me chamar.",
+  prazo: "Confirmar até dia 10/12",
   whatsapp: "5532988979729",
   msgWhatsapp: "Presença confirmada! ❤️",
   padrao: {
