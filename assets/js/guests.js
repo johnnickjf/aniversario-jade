@@ -29,7 +29,7 @@ window.GUESTS = [
   { id: "alyce-martins",    nome: "Alyce Martins",    nivel: 2 },
   { id: "layslla-souza",    nome: "Layslla Souza",    nivel: 2 },
   { id: "matheus-venancio", nome: "Matheus Venâncio", nivel: 2 },
-  { id: "pedro-henrique",   nome: "Pedro Henrique",   nivel: 2 },
+  { id: "pedro-henrique",   nome: "Pedro Henrique",   nivel: 1 },
   { id: "yako-drumont",     nome: "Yako Drumont",     nivel: 1 },
   { id: "mateus-acauhi",    nome: "Mateus Acauhi",    nivel: 1 }
 ];

@@ -59,6 +59,6 @@ Mateus Acauhi  [Simples]
   código: mateus-acauhi
   link: https://SEU-ENDERECO/?id=mateus-acauhi
 
-Pedro Henrique  [Intermediário]
+Pedro Henrique  [Simples]
   código: pedro-henrique
   link: https://SEU-ENDERECO/?id=pedro-henrique
