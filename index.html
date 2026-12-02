@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#6E0F35">
+<title>Convite · Aniversário de Jade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main class="app">
+<div class="stage cv" id="st">
+
+<div class="inv" id="inv">
+<div class="stripe"></div>
+<div class="cvr" id="cvr"><div class="ph"><img id="capa" alt="Jade" src=""><div class="fd"></div></div></div>
+<div style="padding:8px 22px 6px;text-align:center">
+<div class="lbl rise" style="--d:.9s;margin-bottom:12px">Para <span id="pn"></span></div>
+<h1 class="rise" style="--d:1.1s;font-size:34px;line-height:1.1;font-weight:400;margin:0">Aniversário de</h1>
+<div class="sc rise" style="--d:1.3s;font-size:60px;line-height:1.1;color:#6E0F35;margin-bottom:12px">Jade</div>
+</div>
+<div class="bks" id="bks" style="padding:0 22px 26px;text-align:center"></div>
+<div style="padding:0 22px 26px;text-align:center"><button class="btn noexp" id="nx" style="margin-top:6px">Toque para continuar</button></div>
+<div class="ftb"></div>
+</div>
+
+<div class="pn l"></div><div class="pn r"></div>
+
+<div class="hc" id="hc">
+<div class="lbl" style="margin-bottom:24px;color:#FFB6C1">Convite pessoal</div>
+<div style="font-size:40px;line-height:1.05">Você está</div>
+<div class="sc" style="font-size:56px;line-height:1;color:#FFB6C1;margin:4px 0 12px">convidado</div>
+<div style="font-size:24px;font-style:italic;line-height:1.3;margin-bottom:10px">para o meu aniversário</div>
+<div class="sn" style="font-size:12px;letter-spacing:.14em;color:#FFB6C1;margin-bottom:26px">22 · 12 · 19h30</div>
+<div class="lbl" style="font-size:10px;color:#FFB6C1;margin-bottom:14px">Faltam</div>
+<div class="cd dark" data-cd style="margin-bottom:30px"></div>
+<label for="in" class="sn" style="font-size:13px;margin-bottom:14px">Digite seu nome para abrir o convite</label>
+<input id="in" type="text" placeholder="seu nome" autocomplete="off" autocapitalize="words">
+<div id="msg" class="sn" role="status" aria-live="polite" style="min-height:36px;font-size:12px;line-height:1.5;margin:12px auto 8px;max-width:260px"></div>
+<button id="go">Abrir convite</button>
+</div>
+
+<div class="gr" id="gr" aria-hidden="true">
+<div id="dots" style="position:absolute;top:0;left:0;right:0;bottom:0"></div>
+<div class="sc" id="gn" style="font-size:54px;line-height:1.1;color:#FFB6C1"></div>
+<div class="sn" style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-top:12px">Abrindo seu convite</div>
+</div>
+
+</div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/guests.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+CONVIDADOS E CÓDIGOS — Aniversário de Jade
+
+O convidado pode digitar o primeiro nome ou o nome completo (sem importar maiúsculas, acentos ou espaços), ou abrir o link individual.
+Troque SEU-ENDERECO pelo endereço final do site.
+
+Patrícia Andrade  [Completo]
+  código: patricia-andrade
+  link: https://SEU-ENDERECO/?id=patricia-andrade
+
+Johnnick Landim  [Completo]
+  código: johnnick-landim
+  link: https://SEU-ENDERECO/?id=johnnick-landim
+
+Lara Andrade  [Completo]
+  código: lara-andrade
+  link: https://SEU-ENDERECO/?id=lara-andrade
+
+Evelyn De Freitas  [Completo]
+  código: evelyn-de-freitas
+  link: https://SEU-ENDERECO/?id=evelyn-de-freitas
+
+Rita Soares  [Completo]
+  código: rita-soares
+  link: https://SEU-ENDERECO/?id=rita-soares
+
+Mariane Landim  [Intermediário]
+  código: mariane-landim
+  link: https://SEU-ENDERECO/?id=mariane-landim
+
+Danny Stutz  [Intermediário]
+  código: danny-stutz
+  link: https://SEU-ENDERECO/?id=danny-stutz
+
+Ana Paula  [Intermediário]
+  código: ana-paula
+  link: https://SEU-ENDERECO/?id=ana-paula
+
+Ludmila Alves  [Intermediário]
+  código: ludmila-alves
+  link: https://SEU-ENDERECO/?id=ludmila-alves
+
+Alyce Martins  [Intermediário]
+  código: alyce-martins
+  link: https://SEU-ENDERECO/?id=alyce-martins
+
+Layslla Souza  [Intermediário]
+  código: layslla-souza
+  link: https://SEU-ENDERECO/?id=layslla-souza
+
+Matheus Venâncio  [Intermediário]
+  código: matheus-venancio
+  link: https://SEU-ENDERECO/?id=matheus-venancio
+
+Yako Drumont  [Simples]
+  código: yako-drumont
+  link: https://SEU-ENDERECO/?id=yako-drumont
+
+Mateus Acauhi  [Simples]
+  código: mateus-acauhi
+  link: https://SEU-ENDERECO/?id=mateus-acauhi
+
