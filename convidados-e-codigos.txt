@@ -62,3 +62,7 @@ Mateus Acauhi  [Simples]
 Pedro Henrique  [Simples]
   código: pedro-henrique
   link: https://SEU-ENDERECO/?id=pedro-henrique
+
+Amanda Landim  [Intermediário]
+  código: amanda-landim
+  link: https://SEU-ENDERECO/?id=amanda-landim
